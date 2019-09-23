@@ -15,7 +15,9 @@ O Homebrew é um gerenciador de pacotes para OS X muito famoso e útil. Vamos in
 Com o Homebrew instalado, vamos instalar o NodeJS e o Watchman:
 
 `brew update`
+
 `brew install node`
+
 `brew install watchman`
 
 ### Instalando React Native CLI
