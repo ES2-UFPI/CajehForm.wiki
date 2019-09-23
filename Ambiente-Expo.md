@@ -1,4 +1,4 @@
-## Ambiente Expo
+## Instalando Dependências 
 ### Instalando NodeJs
 Precisamos utilizar o node para poder utilizar seu gerenciador de pacotes para instalar a CLI do react native posteriormente.
 Para isso entre no site do nodejs baixe o arquivo e instale.
