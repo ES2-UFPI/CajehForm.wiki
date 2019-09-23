@@ -9,3 +9,4 @@ O editor de código que recomendo é o Visual Studio Code da microsoft, é um ed
 * [Linux](https://github.com/ES2-UFPI/PlataformaCajeh/wiki/Ambiente-Linux)
 * [Windows](https://github.com/ES2-UFPI/PlataformaCajeh/wiki/Ambiente-Windows)
 * [Mac OS](https://github.com/ES2-UFPI/PlataformaCajeh/wiki/Ambiente-Mac-Os)
+* [Expo](https://github.com/ES2-UFPI/PlataformaCajeh/wiki/Ambiente-Expo)
