@@ -1,6 +1,6 @@
 ## Arquitetura Cliente-Servidor
 
-O projeto pode será dividido em duas vertentes, sendo uma delas, a vertente referente à Aplicativo mobile, que representa o Front-End do Software, sendo este o lado Cliente do nosso Modelo Cliente-Servidor. E o back-end, composto por uma API (Application Programing Interface) representando o lado Servidor, com banco de dados em Postgres.
+O projeto será dividido em duas vertentes, sendo uma delas, a vertente referente à interface e interação do usuário com o Software, que representa o Front-End, sendo este o lado Cliente do nosso Modelo Cliente-Servidor. A outra vertente é o back-end, composto por uma API (Application Programing Interface) representando o lado Servidor do modelo, com banco de dados em Postgres.
 
 O front-end será desenvolvido em React Native, framework de javascript que auxilia a criação de aplicativos mobile.
 
