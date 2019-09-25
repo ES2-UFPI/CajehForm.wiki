@@ -1,4 +1,4 @@
-## Arquitetura do Software
+## Arquitetura Cliente-Servidor
 
 O projeto pode será dividido em duas vertentes, sendo uma delas, a vertente referente à Aplicativo mobile, que representa o Front-End do Software, sendo este o lado Cliente do nosso Modelo Cliente-Servidor. E o back-end, composto por uma API (Application Programing Interface) representando o lado Servidor, com banco de dados em Ruby on Rails.
 
