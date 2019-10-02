@@ -28,10 +28,15 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 
 | Tarefa | Pontos | Responsável | Finalizada |
 | --- | --- | --- | --- |
+| Criar a Tela de Lobby | i | @Cajeh | Não |
+| Criar a Componente Publicação | i | @Cajeh | Não |
+| Criar a Componente Material | i | @Cajeh | Não |
+| Criar a Component Publicação Extendida | i | @Cajeh | Não |
+| Criar a Tela de Criar Material | i | @Cajeh | Não |
+| Criar a Tela de Inserir Publicação | i | @Cajeh | Não |
+| Criar a Tela de Publicação Extendida | i | @Cajeh | Não |
 | x | i | y | k |
-| x | i | y | k |
-| x | i | y | k |
-| x | i | y | k |
+
 
 ## Sprint Review 
 
