@@ -29,10 +29,15 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 | Tarefa | Pontos | Responsável | Finalizada |
 | --- | --- | --- | --- |
 | Criar a Tela de Lobby | 3 | @Cajeh | Não |
+| Criar Classe Usuario | 3 | @joaoguilhermelw | Não |
 | Criar a Componente Publicação | 3 | @Cajeh | Não |
+| Criar Classe Publicacao | 5 | @joaoguilhermelw | Não |
+| Criar Classe Material | 3 | @joaoguilhermelw | Não |
 | Criar a Componente Material | 5 | @Cajeh | Não |
 | Criar a Componente Publicação Extendida | 3 | @Cajeh | Não |
+| Criar Classe Comentario | 3 | @joaoguilherme | Não |
 | Criar a Tela de Criar Material | 3 | @Cajeh | Não |
+| Criar Classe Categoria | 2 | @joaoguilherme | Não |
 | Criar a Tela de Inserir Publicação | 5 | @Cajeh | Não |
 | Criar a Tela de Publicação Extendida | 5 | @Cajeh | Não |
 | x | i | y | k |
