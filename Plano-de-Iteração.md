@@ -3,7 +3,7 @@
 | --- | --- | --- | --- |
 | 02/04/2019 | 0.0 | Definição da Primeira Iteração | Cajeh |
 
-## 1 Iteração
+## 1º Iteração
 
 ### Informações do Sprint
 | Descrição | Valor |
@@ -20,9 +20,9 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 | Papel | GitHub |
 | --- | --- |
 | Desenvolvedor e Avaliador | @Cajeh |
+| Desenvolvedor e Avaliador | @jeduardo824 |
 | Desenvolvedor | @luchiago |
 | Desenvolvedor | @joaoguilhermelw |
-| Desenvolvedor | @jeduardo824 |
 
 ## História do Sprint
 
@@ -32,3 +32,31 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 | x | i | y | k |
 | x | i | y | k |
 | x | i | y | k |
+
+## Sprint Review 
+
+### Planejado
+* x
+* y
+* x
+* y
+
+## Implementado
+* x
+* y
+* x
+* y
+
+## Sprint Retrospective
+
+### Problemas
+* x
+* y
+* x
+* y
+
+### Ações
+* x
+* y
+* x
+* y
