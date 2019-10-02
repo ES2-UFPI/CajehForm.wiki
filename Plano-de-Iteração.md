@@ -10,7 +10,7 @@
 | --- | --- |
 | Data de Início | 02/04/2019 | 
 | Data de Término| 16/10/2019| 
-| Total de Pontos | 21 | 
+| Total de Pontos | 43 | 
 | Duração | 15 dias | 
 
 ## Papéis
