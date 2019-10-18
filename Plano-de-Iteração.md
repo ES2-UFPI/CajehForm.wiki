@@ -31,7 +31,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 | 01 | Criar Material | 13 | Não |
 | 02 | Inserir Publicação | 8 | Não |
 | 03 | Tela de Lobby | 8 | Não |
-| 04 | Visualizar Publicação | 13 | Não |
+| 04 | Visualizar Conteúdo | 13 | Não |
 
 ## Sprint Review 
 
