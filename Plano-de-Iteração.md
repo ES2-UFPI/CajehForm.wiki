@@ -61,7 +61,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 * Todas as tarefas definidas para essa iteração foram implementadas com sucesso
 
 ### Notas Do Time (Total 4 pontos)
-| Responsável | Nota|
+| Integrante | Nota|
 | --- | --- |
 | @cajeh | 1,3
 | @jeduardo824 | 0,9
