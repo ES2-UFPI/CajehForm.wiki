@@ -60,7 +60,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 ## Implementado
 * Todas as tarefas definidas para essa iteração foram implementadas com sucesso
 
-### Notas Do Time
+### Nota Dos Integrantes
 | Integrante | Nota| Pontos |
 | --- | --- | --- |
 | @cajeh | 1,3 | 11/12 |
