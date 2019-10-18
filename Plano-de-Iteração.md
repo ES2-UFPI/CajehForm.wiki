@@ -39,6 +39,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 | Tarefa | Pontos | Responsável | Finalizada |
 | --- | --- | --- | --- |
 | Criar Tela de Login | 1 | @cajeh | Sim
+| Utilizar Axios para comunicar Cliente-Servidor | 1 | @cajeh | Sim
 | Selecionar Bibliotecas Front-End | 2 | @cajeh | Sim
 | Configurar Ambiente | 2 | @cajeh | Sim
 | Criar Componente Publicação | 5 | @joaoguilhermelw | Sim
