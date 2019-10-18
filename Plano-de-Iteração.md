@@ -40,21 +40,21 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 | --- | --- | --- | --- |
 | Criar Tela de Login | 1 | @cajeh | Sim
 | Utilizar Axios para comunicar Cliente-Servidor | 1 | @cajeh | Não
-| Selecionar Bibliotecas Front-End | 2 | @cajeh | Sim
-| Configurar Ambiente | 2 | @cajeh | Sim
+| Selecionar Bibliotecas Front-End | 1 | @cajeh | Sim
+| Configurar Ambiente | 1 | @cajeh | Sim
 | Criar Componente Publicação | 5 | @joaoguilhermelw | Sim
 | Criar Componente Material | 2 | @cajeh | Sim
 | Adaptar Projeto para Expo | 2 | @joaoguilhermelw | Sim
-| Criar Constructor Gear | 3 | @cajeh | Sim
+| Criar Constructor Gear | 2 | @cajeh | Sim
 | Criar Modal Padrão | 2 | @cajeh | Sim
 | Criar Tela de Criar Material | 2 | @joaoguilhermelw | Sim
-| Criar Componente Builder | 3 | @cajeh | Sim
+| Criar Componente Builder | 2 | @cajeh | Sim
 | Estruturar Paginação | 1 | @joaoguilhermelw | Nao
 | Configurar Back-End | 5 | @luchiago | Sim
 | Configurações Adicionais no Projeto Back End | 3 | @jeduardo824 | Sim
-| Criar Classe Publicação | 3 | @jeduardo824| Sim
+| Criar Classe Publicação | 2 | @jeduardo824| Sim
 | EndPoint Para Publicações | 5 | @jeduardo824 | Não
-| Model Usuário | 3 | @luchiago | Não
+| Model Usuário | 5 | @luchiago | Não
 
 
 ## Implementado
