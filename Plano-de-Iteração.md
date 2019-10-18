@@ -64,6 +64,6 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 | Responsável | Nota|
 | --- | --- |
 | @cajeh | 1,3
-| @jeduardo | 0,9
+| @jeduardo824 | 0,9
 | @luchiago | 0,9
 | @joaoguilhemerlw | 0,9
