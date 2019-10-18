@@ -39,7 +39,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 | Tarefa | Pontos | Responsável | Finalizada |
 | --- | --- | --- | --- |
 | Criar Tela de Login | 1 | @cajeh | Sim
-| Utilizar Axios para comunicar Cliente-Servidor | 1 | @cajeh | Sim
+| Utilizar Axios para comunicar Cliente-Servidor | 1 | @cajeh | Não
 | Selecionar Bibliotecas Front-End | 2 | @cajeh | Sim
 | Configurar Ambiente | 2 | @cajeh | Sim
 | Criar Componente Publicação | 5 | @joaoguilhermelw | Sim
@@ -52,9 +52,9 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 | Estruturar Paginação | 1 | @joaoguilhermelw | Nao
 | Configurar Back-End | 5 | @luchiago | Sim
 | Configurações Adicionais no Projeto Back End | 3 | @jeduardo824 | Sim
+| Criar Classe Publicação | 3 | @jeduardo824| Sim
 | EndPoint Para Publicações | 5 | @jeduardo824 | Não
 | Model Usuário | 3 | @luchiago | Não
-| Criar Classe Publicação | 3 | @jeduardo824| Não
 
 
 ## Implementado
