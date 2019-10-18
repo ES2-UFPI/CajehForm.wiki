@@ -50,11 +50,11 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 | Criar Tela de Criar Material | 2 | @joaoguilhermelw | Sim
 | Criar Componente Builder | 2 | @cajeh | Sim
 | Estruturar Paginação | 1 | @joaoguilhermelw | Nao
-| Configurar Back-End | 5 | @luchiago | Sim
+| Configurar Back-End | 8 | @luchiago | Sim
 | Configurações Adicionais no Projeto Back End | 3 | @jeduardo824 | Sim
 | Criar Classe Publicação | 2 | @jeduardo824| Sim
 | EndPoint Para Publicações | 5 | @jeduardo824 | Não
-| Model Usuário | 5 | @luchiago | Não
+| Model Usuário | 2 | @luchiago | Não
 
 
 ## Implementado
