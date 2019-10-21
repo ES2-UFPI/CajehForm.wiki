@@ -28,10 +28,10 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 
 | Número | História | Pontos | Finalizada |
 | --- | --- | --- | --- |
-| 01 | Criar Material | 13 | Sim |
-| 02 | Inserir Publicação | 8 | Sim |
-| 03 | Tela de Lobby | 8 | Sim |
-| 04 | Visualizar Conteúdo | 13 | Sim |
+| 01 | Criar Material | 8 | Sim |
+| 02 | Inserir Publicação | 21 | Sim |
+| 03 | Tela de Lobby | 5 | Sim |
+| 04 | Visualizar Conteúdo | 8 | Sim |
 
 ## Sprint Review 
 
