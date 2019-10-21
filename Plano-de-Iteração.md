@@ -29,7 +29,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 | Número | História | Pontos | Finalizada |
 | --- | --- | --- | --- |
 | 01 | Criar Material | 13 | Sim |
-| 02 | Inserir Publicação | 8 | Não |
+| 02 | Inserir Publicação | 8 | Sim |
 | 03 | Tela de Lobby | 8 | Sim |
 | 04 | Visualizar Conteúdo | 13 | Sim |
 
@@ -39,7 +39,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 | Tarefa | Pontos | Responsável | Finalizada |
 | --- | --- | --- | --- |
 | Criar Tela de Login | 1 | @cajeh | Sim
-| Utilizar Axios para comunicar Cliente-Servidor | 1 | @cajeh | Não
+| Utilizar Axios para comunicar Cliente-Servidor | 1 | @cajeh | Sim
 | Selecionar Bibliotecas Front-End | 1 | @cajeh | Sim
 | Configurar Ambiente | 1 | @cajeh | Sim
 | Criar Componente Publicação | 5 | @joaoguilhermelw | Sim
@@ -49,11 +49,11 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 | Criar Modal Padrão | 2 | @cajeh | Sim
 | Criar Tela de Criar Material | 2 | @joaoguilhermelw | Sim
 | Criar Componente Builder | 2 | @cajeh | Sim
-| Estruturar Paginação | 1 | @joaoguilhermelw | Nao
+| Estruturar Paginação | 1 | @joaoguilhermelw | Sim
 | Configurar Back-End | 8 | @luchiago | Sim
 | Configurações Adicionais no Projeto Back End | 3 | @jeduardo824 | Sim
 | Criar Classe Publicação | 2 | @jeduardo824| Sim
-| EndPoint Para Publicações | 5 | @jeduardo824 | Não
+| EndPoint Para Publicações | 5 | @jeduardo824 | Sim
 | Model Usuário | 2 | @luchiago | Não
 
 
@@ -63,7 +63,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 ### Nota Dos Integrantes
 | Integrante | Nota| Pontos |
 | --- | --- | --- |
-| @cajeh | 1,3 | 11/12 |
-| @jeduardo824 | 0,9 | 5/10 |
-| @joaoguilhemerlw | 0,9 | 9/10 |
+| @cajeh | 1,3 | 12/12 |
+| @jeduardo824 | 0,9 | 10/10 |
+| @joaoguilhemerlw | 0,9 | 10/10 |
 | @luchiago | 0,9| 8/10 |
