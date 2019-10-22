@@ -67,3 +67,18 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 | @jeduardo824 | 0,9 | 10/10 |
 | @joaoguilhemerlw | 0,9 | 10/10 |
 | @luchiago | 0,9| 10/10 |
+
+## Sprint Retrospective
+
+### Problemas
+
+* Processo de Revisão Custoso
+* Descrição pobre das tarefas
+* Commits desorganizados
+
+### Ações
+
+* Definir mais avaliadores
+* Implementar integração continua
+* Descrever Melhor as tarefas
+* Fazer Commits mais bem organizados utilizando cherry pick
