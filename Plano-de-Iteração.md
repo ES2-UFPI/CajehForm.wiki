@@ -93,8 +93,8 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 | --- | --- |
 | Data de Início | 23/10/2019 | 
 | Data de Término| 04/11/2019| 
-| Total de Pontos | 15 | 
-| Duração | 20 dias | 
+| Total de Pontos | 39 | 
+| Duração | 15 dias | 
 | Líder | Luchiago | 
 
 ## Papéis
