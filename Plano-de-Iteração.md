@@ -2,7 +2,7 @@
 | Data | Versão | Descrição | Ator |
 | --- | --- | --- | --- |
 | 02/10/2019 | 0.0 | Definição da Primeira Iteração | Cajeh |
-| 21/10/2019 | 0.0 | Definição do Sprint Review da Primeira Iteração | Cajeh |
+| 21/10/2019 | 0.0 | Definição do Sprint Review/Retrospective da Primeira Iteração | Cajeh |
 ## 1º Iteração
 
 ### Informações do Sprint
