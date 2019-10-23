@@ -3,6 +3,8 @@
 | --- | --- | --- | --- |
 | 02/10/2019 | 0.0 | Definição da Primeira Iteração | Cajeh |
 | 21/10/2019 | 0.0 | Definição do Sprint Review/Retrospective da Primeira Iteração | Cajeh |
+| 23/10/2019 | 0.0 |Definição da Segunda Iteração  | Luchiago |
+
 ## 1º Iteração
 
 ### Informações do Sprint
@@ -82,3 +84,33 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 * Implementar integração continua
 * Descrever Melhor as tarefas
 * Fazer Commits mais bem organizados utilizando cherry pick
+
+## 2º Iteração
+
+### Informações do Sprint
+| Descrição | Valor |
+| --- | --- |
+| Data de Início | 23/10/2019 | 
+| Data de Término| 04/11/2019| 
+| Total de Pontos | 15 | 
+| Duração | 20 dias | 
+
+## Papéis
+
+Todos os integrantes irão ter o papel de desenvolvedor e três desses integrantes também terão o papel de avaliar os código que possivelmente irão para a branch master.
+
+| Papel | GitHub |
+| --- | --- |
+| Desenvolvedor e Avaliador | @Cajeh |
+| Desenvolvedor e Avaliador | @jeduardo824 |
+| Desenvolvedor e Avaliador | @luchiago |
+| Desenvolvedor | @joaoguilhermelw |
+
+## História do Sprint
+
+| Número | História | Pontos | Finalizada |
+| --- | --- | --- | --- |
+| 01 | Autenticação Colaborador e Assinante | 13 | Não |
+| 02 | Visitar Perfil | 8 | Não |
+| 03 | Meu Perfil | 5 | Não |
+| 04 | Salvar Publicação | 13 | Não |
