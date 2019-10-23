@@ -14,6 +14,7 @@
 | Data de Término| 21/10/2019| 
 | Total de Pontos | 42 | 
 | Duração | 20 dias | 
+| Líder | Cajeh | 
 
 ## Papéis
 
@@ -94,6 +95,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 | Data de Término| 04/11/2019| 
 | Total de Pontos | 15 | 
 | Duração | 20 dias | 
+| Líder | Luchiago | 
 
 ## Papéis
 
