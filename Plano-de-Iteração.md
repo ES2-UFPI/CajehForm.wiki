@@ -138,8 +138,6 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | Salvar publicação | 3 | @cajeh | Não
 | Autenticação com o Auth Token | 3 | @cajeh | Não
 
-@cajeh, @joaoguilhermelw, @jeduardo824
-
 
 ## Implementado
 * Nem todas as tarefas da iteração foram implementadas com sucesso
