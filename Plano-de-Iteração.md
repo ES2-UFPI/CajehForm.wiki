@@ -113,6 +113,6 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | Número | História | Pontos | Finalizada |
 | --- | --- | --- | --- |
 | 01 | Autenticação Colaborador e Assinante | 13 | Não |
-| 02 | Visitar Perfil | 8 | Não |
-| 03 | Meu Perfil | 5 | Não |
-| 04 | Salvar Publicação | 13 | Não |
+| 02 | Visitar Perfil | 8 | Sim |
+| 03 | Meu Perfil | 5 | Sim |
+| 04 | Salvar Publicação | 13 | Sim |
