@@ -2,8 +2,10 @@
 | Data | Versão | Descrição | Ator |
 | --- | --- | --- | --- |
 | 02/10/2019 | 0.0 | Definição da Primeira Iteração | Cajeh |
-| 21/10/2019 | 0.0 | Definição do Sprint Review/Retrospective da Primeira Iteração | Cajeh |
-| 23/10/2019 | 0.0 |Definição da Segunda Iteração  | Luchiago |
+| 21/10/2019 | 0.1 | Definição do Sprint Review/Retrospective da Primeira Iteração | Cajeh |
+| 23/10/2019 | 0.1 | Definição da Segunda Iteração  | Luchiago |
+| 11/11/2019 | 0.2 | Definição do Sprint Review/Retrospective da Segunda Iteração | Luchiago |
+| 13/11/2019 | 0.2 | Definição da Terceira Iteração | Luchiago |
 
 ## 1º Iteração
 
@@ -116,3 +118,48 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | 02 | Visitar Perfil | 8 | Sim |
 | 03 | Meu Perfil | 5 | Sim |
 | 04 | Salvar Publicação | 13 | Sim |
+
+## Sprint Review 
+
+### Planejado
+| Tarefa | Pontos | Responsável | Finalizada |
+| --- | --- | --- | --- |
+| Criar autorização com a gem Cancan | 3 | @luchiago | Sim
+| Criar autenticação com a gem Devise | 3 | @jeduardo824 | Não
+| Adicionar testes de User | 5 | @luchiago | Sim
+| Adicionar testes de Publicação | 5 | @jeduardo | Sim
+| Adicionar CI (Back-end) | 2 | @jeduardo824 | Sim
+| Criar tabela intermediária para salvar publicação | 5 | @jeduardo824 | Não
+| Criar tela de Perfil | 3 | @joaoguilhermelw | Sim
+| Criar tela de autenticação | 3 | @joaoguilhermelw | Sim
+| Criar tela de login | 3 | @joaoguilhermelw | Sim
+| Criar tela de cadastro | 5 | @joaoguilhermelw | Sim
+| Adicionar CI | 2 | @cajeh | Não
+| Salvar publicação | 3 | @cajeh | Não
+| Autenticação com o Auth Token | 3 | @cajeh | Não
+
+@cajeh, @joaoguilhermelw, @jeduardo824
+
+
+## Implementado
+* Nem todas as tarefas da iteração foram implementadas com sucesso
+
+### Avaliação do Time
+| Integrante | Nota| Pontos |
+| --- | --- | --- |
+| @cajeh | 0,5 | 5/10 |
+| @jeduardo824 | 1,1 | 10/10 |
+| @joaoguilhemerlw | 1,1 | 10/10 |
+| @luchiago | 1,3 | 10/10 |
+
+## Sprint Retrospective
+
+### Problemas
+
+* Processo de Revisão Custoso
+* Commits desorganizados
+
+### Ações
+
+* Fazer testes
+* Priorizar tarefas incrementais
