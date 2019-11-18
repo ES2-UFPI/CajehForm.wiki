@@ -60,3 +60,6 @@ test('shows the children when the checkbox is checked', () => {
 })
 ```
 
+## Para rodar os testes
+`npm test`
+
