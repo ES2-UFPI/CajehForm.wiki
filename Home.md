@@ -7,6 +7,9 @@
 * [Tutorial React Native](https://github.com/ES2-UFPI/PlataformaCajeh/wiki/Tutorial-React-Native)
 * [Tutorial Ruby On Rails](https://github.com/ES2-UFPI/PlataformaCajeh/wiki/Tutorial-Ruby-On-Rails)
 * [Plano de Iteração](https://github.com/ES2-UFPI/PlataformaCajeh/wiki/Plano-de-Iteração)
+* [Tutorial Teste Front-End]()
+* [Tutorial Teste Back-End]()
+
 ### Cajeh Integrantes
 1. Daniel de Alencar
 2. João Guilherme Lima
