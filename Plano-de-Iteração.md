@@ -189,6 +189,6 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | Número | História | Pontos | Finalizada |
 | --- | --- | --- | --- |
 | 01 | Autenticação Colaborador e Assinante | 8 | Não |
-| 02 | Categorias | 8 | Sim |
-| 03 | Comentários | 7 | Sim |
-| 04 | Testes automatizados | 6 | Sim |
+| 02 | Categorias | 8 | Não |
+| 03 | Comentários | 7 | Não |
+| 04 | Testes automatizados | 6 | Não |
