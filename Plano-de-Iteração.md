@@ -161,3 +161,34 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 
 * Fazer testes
 * Priorizar tarefas incrementais
+
+## 3º Iteração
+
+### Informações do Sprint
+| Descrição | Valor |
+| --- | --- |
+| Data de Início | 20/11/2019 | 
+| Data de Término| 02/12/2019| 
+| Total de Pontos | 30 | 
+| Duração | 13 dias | 
+| Líder | joaoguilhermelw | 
+
+## Papéis
+
+Todos os integrantes irão ter o papel de desenvolvedor e três desses integrantes também terão o papel de avaliar os código que possivelmente irão para a branch master.
+
+| Papel | GitHub |
+| --- | --- |
+| Desenvolvedor e Avaliador | @Cajeh |
+| Desenvolvedor e Avaliador | @jeduardo824 |
+| Desenvolvedor e Avaliador | @luchiago |
+| Desenvolvedor | @joaoguilhermelw |
+
+## História do Sprint
+
+| Número | História | Pontos | Finalizada |
+| --- | --- | --- | --- |
+| 01 | Autenticação Colaborador e Assinante | 8 | Não |
+| 02 | Categorias | 8 | Sim |
+| 03 | Comentários | 7 | Sim |
+| 04 | Testes automatizados | 6 | Sim |
