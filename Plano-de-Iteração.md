@@ -181,8 +181,8 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | --- | --- |
 | Desenvolvedor e Avaliador | @Cajeh |
 | Desenvolvedor e Avaliador | @jeduardo824 |
-| Desenvolvedor e Avaliador | @luchiago |
-| Desenvolvedor | @joaoguilhermelw |
+| Desenvolvedor | @luchiago |
+| Desenvolvedor e Avaliador | @joaoguilhermelw |
 
 ## História do Sprint
 
