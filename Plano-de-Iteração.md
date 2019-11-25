@@ -169,7 +169,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | --- | --- |
 | Data de Início | 20/11/2019 | 
 | Data de Término| 02/12/2019| 
-| Total de Pontos | 30 | 
+| Total de Pontos | 29 | 
 | Duração | 13 dias | 
 | Líder | joaoguilhermelw | 
 
@@ -188,7 +188,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 
 | Número | História | Pontos | Finalizada |
 | --- | --- | --- | --- |
-| 01 | Autenticação Colaborador e Assinante | 8 | Não |
+| 01 | Visualizar Categorias | 5 | Não |
 | 02 | Categorias | 8 | Não |
-| 03 | Comentários | 7 | Não |
-| 04 | Testes automatizados | 6 | Não |
+| 03 | Comentários | 8 | Não |
+| 04 | Testes automatizados | 8 | Não |
