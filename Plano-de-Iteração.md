@@ -188,7 +188,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 
 | Número | História | Pontos | Finalizada |
 | --- | --- | --- | --- |
-| 01 | Visualizar Categorias | 5 | Não |
-| 02 | Categorias | 8 | Não |
-| 03 | Comentários | 8 | Não |
-| 04 | Testes automatizados | 8 | Não |
+| 01 | Visualizar Categorias | 5 | Sim |
+| 02 | Categorias | 8 | Sim |
+| 03 | Comentários | 8 | Som |
+| 04 | Adicionar Mais Layouts | 8 | Som |
