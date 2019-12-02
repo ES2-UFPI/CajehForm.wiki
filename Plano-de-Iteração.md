@@ -190,5 +190,5 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | --- | --- | --- | --- |
 | 01 | Visualizar Categorias | 5 | Sim |
 | 02 | Categorias | 8 | Sim |
-| 03 | Comentários | 8 | Som |
-| 04 | Adicionar Mais Layouts | 8 | Som |
+| 03 | Comentários | 8 | Sim |
+| 04 | Adicionar Mais Layouts | 8 | Sim |
