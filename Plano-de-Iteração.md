@@ -215,16 +215,18 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 ### Avaliação do Time
 | Integrante | Nota| Pontos |
 | --- | --- | --- |
-| @cajeh | 1,3 | 12/12 |
-| @jeduardo824 | 0,9 | 10/10 |
-| @joaoguilhermelw | 1,0 | 10/10 |
-| @luchiago | 0,8 | 10/10 |
+| @cajeh | 1,3 | 14/14 |
+| @jeduardo824 | 0,9 | 03/03 |
+| @joaoguilhermelw | 1,0 | 07/07 |
+| @luchiago | 0,8 | 05/05 |
 
 ## Sprint Retrospective
 
 ### Problemas
 
 * Processo de Revisão Custoso
+* Gerenciamento do curto tempo para produção em conjunto com atividades alheias à matéria
+
 
 ### Ações
 
