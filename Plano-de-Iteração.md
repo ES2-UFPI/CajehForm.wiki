@@ -192,3 +192,19 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | 02 | Categorias | 8 | Sim |
 | 03 | Comentários | 8 | Sim |
 | 04 | Adicionar Mais Layouts | 8 | Sim |
+
+## Sprint Review 
+
+### Planejado
+| Tarefa | Pontos | Responsável | Finalizada |
+| --- | --- | --- | --- |
+| Testes Automatizados com Jest (Front-End) parte 1  | 3 | @joaoguilhermelw | Sim
+| Salvar publicação | 3 | @cajeh | Sim
+| Ver Minhas publicações Salvas | 3 | @cajeh | Sim
+| Adicionar Comentários | 3 | @joaoguilhermelw | Sim
+| Adicionar layouts | 8 | @cajeh | Sim
+| Selecionar Categoria | 1 | @joaoguilhermelw | Sim
+| Model e Controller Comentários | 3 | @luchiago | Sim
+| Model e Controller Categoria | 3 | @jeduardo824 | Sim
+| Adicionar atributos na publicação | 1 | @luchiago | Sim
+| Bug fix no Model de Publicação | 1 | @luchiago | Sim
