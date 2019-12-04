@@ -199,7 +199,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 ### Planejado
 | Tarefa | Pontos | Responsável | Finalizada |
 | --- | --- | --- | --- |
-| Testes Automatizados com Jest (Front-End) parte 1  | 3 | @joaoguilhermelw | Sim
+| Testes Automatizados com Jest | 3 | @joaoguilhermelw | Sim
 | Salvar publicação | 3 | @cajeh | Sim
 | Ver Minhas publicações Salvas | 3 | @cajeh | Sim
 | Adicionar Comentários | 3 | @joaoguilhermelw | Sim
