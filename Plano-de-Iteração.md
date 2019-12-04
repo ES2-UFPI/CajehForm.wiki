@@ -147,7 +147,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | --- | --- | --- |
 | @cajeh | 0,5 | 5/10 |
 | @jeduardo824 | 1,1 | 10/10 |
-| @joaoguilhemerlw | 1,1 | 10/10 |
+| @joaoguilhermelw | 1,1 | 10/10 |
 | @luchiago | 1,3 | 10/10 |
 
 ## Sprint Retrospective
@@ -208,3 +208,24 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | Model e Controller Categoria | 3 | @jeduardo824 | Sim
 | Adicionar atributos na publicação | 1 | @luchiago | Sim
 | Bug fix no Model de Publicação | 1 | @luchiago | Sim
+
+## Implementado
+* Todas as tarefas definidas para essa iteração foram implementadas com sucesso
+
+### Avaliação do Time
+| Integrante | Nota| Pontos |
+| --- | --- | --- |
+| @cajeh | 1,3 | 12/12 |
+| @jeduardo824 | 0,9 | 10/10 |
+| @joaoguilhermelw | 1,0 | 10/10 |
+| @luchiago | 0,8 | 10/10 |
+
+## Sprint Retrospective
+
+### Problemas
+
+* Processo de Revisão Custoso
+
+### Ações
+
+* Apresentar produto final ao cliente
