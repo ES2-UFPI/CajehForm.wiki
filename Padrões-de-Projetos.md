@@ -1,3 +1,5 @@
+Os seguintes Padrões de Projeto (Design Patterns) foram utilizados no desenvolvimento do software Cajeh, segue um exemplo do uso de cada padrão de projeto.
+
 ## State
 State hoisting
 function-component don't hold state (as the name implies).
