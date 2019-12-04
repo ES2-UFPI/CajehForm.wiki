@@ -23,11 +23,19 @@ $ rails generate rspec:install
 ```
 
 ## Exemplo
+Teste de model de Publication como exemplo
 ```ruby
-RSpec.describe 'Post' do
-  context 'before publication' do
-    it 'cannot have comments' do
-      expect { Post.create.comments.create! }.to raise_error(ActiveRecord::RecordInvalid)
+RSpec.describe Publication, type: :model do
+  context "with valid attributes" do
+    subject do
+      described_class.new(
+        title: "Testing a publication",
+        content: "Content to test a Publication. Lets see if this works.",
+        user: create(:user)
+      )
+    end
+    it "is valid" do
+      expect(subject).to be_valid
     end
   end
 end
