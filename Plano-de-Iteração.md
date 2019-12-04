@@ -221,6 +221,8 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | @joaoguilhermelw | 1,0 | 07/07 |
 | @luchiago | 0,8 | 05/05 |
 
+### Link para Sprint Review
+https://docs.google.com/presentation/d/1atDim9OagbwDeqFEXVlKNhkmOGHKf7SCM2ewrM5GeVY/edit?usp=sharing
 ## Sprint Retrospective
 
 ### Problemas
