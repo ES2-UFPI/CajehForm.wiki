@@ -6,6 +6,7 @@
 | 23/10/2019 | 0.1 | Definição da Segunda Iteração  | Luchiago |
 | 11/11/2019 | 0.2 | Definição do Sprint Review/Retrospective da Segunda Iteração | Luchiago |
 | 13/11/2019 | 0.2 | Definição da Terceira Iteração | Luchiago |
+| 02/12/2019 | 0.3 | Definição do Sprint Review/Retrospective da Terceira Iteração | Joaoguilhermelw |
 
 ## 1º Iteração
 
