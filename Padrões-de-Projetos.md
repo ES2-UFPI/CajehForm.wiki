@@ -106,10 +106,13 @@ changeCat = (category) => {
       }
 ```
 O primeiro código apresenta o Consumo do State, estando vinculada à componente Flatlist, a qual renderiza todas as publicações. caso state.lobby == 0, a Flatlist renderiza todas as componentes.
+
 Caso a função changeCat (segundo código )seja chamada, nota-se que 3 estados são atualizados, entre eles state.lobby que agora é 1.
+
 Nota-se também que ocorre uma requisição que atualiaza todas as publicações em : publications: [...response.data].
 Com a alteração do State, ocorre a alteração na Componente FlatList, que agora renderiza apenas as publicações de determinada Categoria (escolhida em catSelect: category).
-No primeiro código tambèm vêmos o uso do Padrão de Projeto Proxy, o qual determina um Objeto Real, e Objetos Imagens. <Publish/> no caso, é o Objeto Real que recebe parâmetros dinâmicos para representar diferentes Objetos Imagem. -> Explicação abaixo
+
+No primeiro código tambèm vêmos o uso do Padrão de Projeto Proxy, o qual determina um Objeto Real, e Objetos Imagens. *Publish* no caso, é o Objeto Real que recebe parâmetros dinâmicos para representar diferentes Objetos Imagem. -> Explicação abaixo
 
 ## Proxy
 
